@@ -1,0 +1,22 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.pyc
+backend/.env
+backend/jtas.db
+backend/.coverage
+backend/htmlcov/
+backend/.ruff_cache/
+backend/.pytest_cache/
+
+# Node.js
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+
+# Root venv
+/venv/
+
+# OS
+.DS_Store
